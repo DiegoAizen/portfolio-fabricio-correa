@@ -149,7 +149,7 @@ export const projects: PortfolioProject[] = [
       "Agentes especializados por clase de activo.",
       "Backtesting y registro de resultados.",
       "Monitorización de rendimiento y drawdown.",
-      "Separación de entornos demo y real.",
+      "Entorno demo y controles de riesgo.",
     ],
     technologies: ["Python", "MetaTrader 5", "MQL5", "Pine Script", "TradingView"],
     status: "Laboratorio interno",
