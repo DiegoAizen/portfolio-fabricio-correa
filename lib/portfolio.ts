@@ -325,7 +325,7 @@ export const projects: PortfolioProject[] = [
       "Tareas de guardado y ubicación con trazabilidad.",
       "Estimador de planes, cuenta, consumo y facturación como alcance web."
     ],
-    technologies: ["Next.js", "PostgreSQL", "Neon", "Stripe", "QR", "React Native"],
+    technologies: ["Next.js", "PostgreSQL", "Neon", "Stripe", "QR"],
     status: "En desarrollo",
     featured: false,
     note: "Proyecto en desarrollo. Las funciones comerciales y de facturación deben distinguirse de los flujos operativos que estén realmente desplegados."
