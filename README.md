@@ -17,14 +17,18 @@ npm run dev
 
 - `npm run dev`: servidor local.
 - `npm run lint`: ESLint.
+- `npm run typecheck`: comprobación TypeScript.
 - `npm run build`: build de producción.
+- `npm run check`: lint, typecheck y build en secuencia.
 
 ## Estructura principal
 
 - `app/`: rutas y metadata.
 - `components/PortfolioHome.tsx`: página principal.
+- `components/SiteChrome.tsx`: navegación pública, excluida del admin.
 - `lib/portfolio.ts`: fuente central del contenido público.
 - `app/ai-knowledge`: contenido estructurado para asistentes.
+- `app/api/knowledge`: endpoint JSON público para integraciones.
 - `app/llms.txt`: índice de contenido legible por modelos.
 - `app/sitemap.ts` y `app/robots.ts`: SEO técnico.
 
@@ -32,9 +36,9 @@ npm run dev
 
 - `main`: producción.
 - `developer`: desarrollo activo.
-- `pruebas`: validación previa a producción.
+- `pruebas`: validación previa a producción (si se necesita).
 
-Los cambios se desarrollan en `developer`; no se publica desde esta rama. La promoción a `main` se realiza solo después de validar el bloque completo.
+Los cambios se desarrollan en `developer`; la promoción a `main` se realiza solo después de validar el bloque completo.
 
 ## Contenido y veracidad
 
