@@ -20,12 +20,12 @@ export default function ProjectCatalog() {
   return (
     <div>
       <div className="catalog-controls">
-        <label className="catalog-search">
+        <div className="catalog-search">
           <span aria-hidden="true">⌕</span>
-          <span className="sr-only">Buscar proyectos</span>
-          <input value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Buscar por nombre, tecnología o área..." />
+          <label className="sr-only" htmlFor="project-search">Buscar proyectos</label>
+          <input id="project-search" type="search" value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Buscar por nombre, tecnología o área..." />
           {query ? <button type="button" onClick={() => setQuery("")} aria-label="Limpiar búsqueda">×</button> : null}
-        </label>
+        </div>
         <p className="catalog-count" aria-live="polite">{filteredProjects.length} de {projects.length} proyectos</p>
       </div>
       <div className="catalog-filters" aria-label="Filtrar proyectos por categoría">
