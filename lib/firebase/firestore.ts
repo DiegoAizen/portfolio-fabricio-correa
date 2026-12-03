@@ -8,10 +8,7 @@ import {
   deleteDoc,
   query,
   where,
-  orderBy,
   Timestamp,
-  Query,
-  DocumentData,
 } from 'firebase/firestore';
 import { db } from './config';
 import type { Project, NewProject, UpdateProject, Skill, NewSkill, UpdateSkill } from '@/types';

@@ -30,7 +30,8 @@ async function seedProjects() {
   const projectsRef = collection(db, 'projects');
 
   for (const project of projects) {
-    const { id, ...projectData } = project;
+    const projectData = { ...project };
+    delete projectData.id;
 
     try {
       const docRef = await addDoc(projectsRef, {
