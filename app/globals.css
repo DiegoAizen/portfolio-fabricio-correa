@@ -266,3 +266,16 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .not-found-content h1 { margin: 15px 0; font-size: clamp(52px, 8vw, 88px); line-height: .98; letter-spacing: -.075em; }
 .not-found-content h1 span { color: var(--accent); }
 .not-found-content > p:not(.eyebrow) { max-width: 430px; margin: 18px 0 28px; color: var(--muted); font-size: 13px; line-height: 1.8; }
+
+.project-status.status-development { color: #b7d77c; }
+.project-status.status-development i { background: #b7d77c; box-shadow: 0 0 12px rgba(183,215,124,.45); }
+.project-status.status-pilot { color: #8ed4df; }
+.project-status.status-pilot i { background: #8ed4df; box-shadow: 0 0 12px rgba(142,212,223,.4); }
+.project-status.status-demo { color: #c3a5ee; }
+.project-status.status-demo i { background: #c3a5ee; box-shadow: 0 0 12px rgba(195,165,238,.4); }
+.project-status.status-planning { color: #b2b8c2; }
+.project-status.status-planning i { background: #858d99; box-shadow: none; }
+.project-status.status-research { color: #e2bd82; }
+.project-status.status-research i { background: #e2bd82; box-shadow: none; }
+.project-status.status-lab { color: #9da5b2; }
+.project-status.status-lab i { background: #7d8794; box-shadow: none; }

@@ -1,5 +1,16 @@
 export type ProjectStatus = "En desarrollo" | "MVP / piloto" | "Demo / prototipo" | "Diseño / planificación" | "Investigación" | "Laboratorio interno";
 
+export function getStatusClass(status: ProjectStatus): string {
+  switch (status) {
+    case "En desarrollo": return "status-development";
+    case "MVP / piloto": return "status-pilot";
+    case "Demo / prototipo": return "status-demo";
+    case "Diseño / planificación": return "status-planning";
+    case "Investigación": return "status-research";
+    case "Laboratorio interno": return "status-lab";
+  }
+}
+
 export type PortfolioProject = {
   slug: string;
   name: string;

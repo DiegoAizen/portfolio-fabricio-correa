@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { projects } from "@/lib/portfolio";
+import { getStatusClass, projects } from "@/lib/portfolio";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -23,7 +23,7 @@ export default async function ProjectDetailPage({ params }: Props) {
 
   return (
     <>
-      <section className="inner-hero"><div className="container"><Link className="text-link" href="/proyectos">← Volver a proyectos</Link><p className="eyebrow" style={{ marginTop: 34 }}>{project.category}</p><h1>{project.name}</h1><p>{project.tagline}</p><div className="project-status" style={{ marginTop: 20 }}><i />{project.status}</div></div></section>
+      <section className="inner-hero"><div className="container"><Link className="text-link" href="/proyectos">← Volver a proyectos</Link><p className="eyebrow" style={{ marginTop: 34 }}>{project.category}</p><h1>{project.name}</h1><p>{project.tagline}</p><div className={`project-status ${getStatusClass(project.status)}`} style={{ marginTop: 20 }}><i />{project.status}</div></div></section>
       <section className="inner-content"><div className="container detail-layout">
         <div className="detail-main">
           <p>{project.description}</p>

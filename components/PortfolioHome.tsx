@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { faqs, profile, projects, services } from "@/lib/portfolio";
+import { faqs, getStatusClass, profile, projects, services } from "@/lib/portfolio";
 
 const Arrow = () => <span aria-hidden="true" className="transition-transform group-hover:translate-x-1">↗</span>;
 
@@ -18,7 +18,7 @@ function ProjectCard({ project, index }: { project: (typeof projects)[number]; i
     <article className={`project-card project-card-${index + 1}`}>
       <div className="project-card-topline">
         <span className="project-category">{project.category}</span>
-        <span className="project-status"><i />{project.status}</span>
+        <span className={`project-status ${getStatusClass(project.status)}`}><i />{project.status}</span>
       </div>
       <div className="project-art" aria-hidden="true">
         <div className="art-orbit art-orbit-one" />

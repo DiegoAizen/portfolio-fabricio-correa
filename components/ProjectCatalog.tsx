@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from "react";
 import Link from "next/link";
-import { projects } from "@/lib/portfolio";
+import { getStatusClass, projects } from "@/lib/portfolio";
 
 export default function ProjectCatalog() {
   const [query, setQuery] = useState("");
@@ -37,7 +37,7 @@ export default function ProjectCatalog() {
             <article className="catalog-card" key={project.slug}>
               <div className="project-card-topline" style={{ padding: 0, border: 0 }}>
                 <span className="project-category">{project.category}</span>
-                <span className="project-status"><i />{project.status}</span>
+                <span className={`project-status ${getStatusClass(project.status)}`}><i />{project.status}</span>
               </div>
               <h2>{project.name}</h2><p>{project.tagline}</p><p>{project.description}</p>
               <div className="tag-list">{project.technologies.slice(0, 5).map((technology) => <span key={technology}>{technology}</span>)}</div>
