@@ -418,7 +418,7 @@ export const faqs = [
   {
     question: "¿Cuánto cuesta desarrollar un proyecto?",
     answer:
-      "El presupuesto depende del alcance, la complejidad, las integraciones y las plataformas necesarias. No se publica una tarifa genérica; se prepara una estimación después de conocer los requisitos.",
+      "Hay rangos orientativos publicados: una landing page desde 250 €, una web corporativa desde 450 €, un asistente básico de WhatsApp desde 250 € y automatizaciones desde 150 €. Son importes iniciales sin IVA, no presupuestos cerrados. El precio final depende del alcance, las funcionalidades, las integraciones y los costes externos. Las cuotas mensuales y consumos de terceros se indican por separado.",
   },
   {
     question: "¿Bizzoo Comercio y Bizzoo Asistente son lo mismo?",
