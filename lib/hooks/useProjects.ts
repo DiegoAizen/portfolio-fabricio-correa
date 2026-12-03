@@ -26,7 +26,7 @@ export function useProjects() {
       const id = await createProjectFS(project);
       return id;
     } catch (err: unknown) {
-      const errorMsg = err.message || 'Error al crear proyecto';
+      const errorMsg = err instanceof Error ? err.message : 'Error al crear proyecto';
       setError(errorMsg);
       throw err;
     } finally {
@@ -45,7 +45,7 @@ export function useProjects() {
     try {
       await updateProjectFS(id, updates);
     } catch (err: unknown) {
-      const errorMsg = err.message || 'Error al actualizar proyecto';
+      const errorMsg = err instanceof Error ? err.message : 'Error al actualizar proyecto';
       setError(errorMsg);
       throw err;
     } finally {
@@ -64,7 +64,7 @@ export function useProjects() {
     try {
       await deleteProjectFS(id);
     } catch (err: unknown) {
-      const errorMsg = err.message || 'Error al eliminar proyecto';
+      const errorMsg = err instanceof Error ? err.message : 'Error al eliminar proyecto';
       setError(errorMsg);
       throw err;
     } finally {

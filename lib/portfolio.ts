@@ -177,6 +177,7 @@ export const projects: PortfolioProject[] = [
     ],
     technologies: ["Next.js", "Neon", "IA", "Agentes", "Automatización"],
     status: "Diseño / planificación",
+    featured: false,
   },
   {
     slug: "postalsorter",
@@ -197,6 +198,7 @@ export const projects: PortfolioProject[] = [
     ],
     technologies: ["Expo", "React Native", "ML Kit OCR", "GeoBCN", "Neon PostgreSQL", "Google Maps"],
     status: "MVP / piloto",
+    featured: false,
     note: "MVP para demostración y piloto controlado. La presentación pública excluye datos postales, direcciones y detalles operativos de terceros."
   },
   {
@@ -218,6 +220,7 @@ export const projects: PortfolioProject[] = [
     ],
     technologies: ["MCP", "NotebookLM", "Vercel", "GitHub"],
     status: "Laboratorio interno",
+    featured: false,
     note: "Se presenta solo a nivel conceptual; no se publican endpoints privados, identificadores ni credenciales.",
   },
 ];

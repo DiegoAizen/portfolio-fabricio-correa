@@ -26,7 +26,7 @@ export function useSkills() {
       const id = await createSkillFS(skill);
       return id;
     } catch (err: unknown) {
-      const errorMsg = err.message || 'Error al crear habilidad';
+      const errorMsg = err instanceof Error ? err.message : 'Error al crear habilidad';
       setError(errorMsg);
       throw err;
     } finally {
@@ -45,7 +45,7 @@ export function useSkills() {
     try {
       await updateSkillFS(id, updates);
     } catch (err: unknown) {
-      const errorMsg = err.message || 'Error al actualizar habilidad';
+      const errorMsg = err instanceof Error ? err.message : 'Error al actualizar habilidad';
       setError(errorMsg);
       throw err;
     } finally {
@@ -64,7 +64,7 @@ export function useSkills() {
     try {
       await deleteSkillFS(id);
     } catch (err: unknown) {
-      const errorMsg = err.message || 'Error al eliminar habilidad';
+      const errorMsg = err instanceof Error ? err.message : 'Error al eliminar habilidad';
       setError(errorMsg);
       throw err;
     } finally {
