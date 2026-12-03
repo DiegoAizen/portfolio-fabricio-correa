@@ -67,8 +67,8 @@ export default function ProjectForm({ project, mode }: ProjectFormProps) {
 
       router.push("/admin/dashboard");
       router.refresh();
-    } catch (err: any) {
-      setError(err.message || "Error al guardar proyecto");
+    } catch (err: unknown) {
+      setError(err instanceof Error ? err.message : "Error al guardar proyecto");
     } finally {
       setLoading(false);
     }

@@ -69,9 +69,9 @@ function DashboardContent() {
     try {
       await deleteProject(id);
       setProjects(projects.filter(p => p.id !== id));
-    } catch (error: any) {
+    } catch (error: unknown) {
       console.error('Error deleting project:', error);
-      alert(error.message || 'Error al eliminar proyecto');
+      alert(error instanceof Error ? error.message : 'Error al eliminar proyecto');
     } finally {
       setDeletingId(null);
     }
@@ -84,9 +84,9 @@ function DashboardContent() {
     try {
       await deleteSkill(id);
       setSkills(skills.filter(s => s.id !== id));
-    } catch (error: any) {
+    } catch (error: unknown) {
       console.error('Error deleting skill:', error);
-      alert(error.message || 'Error al eliminar habilidad');
+      alert(error instanceof Error ? error.message : 'Error al eliminar habilidad');
     } finally {
       setDeletingId(null);
     }

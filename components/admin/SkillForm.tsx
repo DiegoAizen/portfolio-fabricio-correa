@@ -54,8 +54,8 @@ export default function SkillForm({ skill, mode }: SkillFormProps) {
 
       router.push("/admin/dashboard");
       router.refresh();
-    } catch (err: any) {
-      setError(err.message || "Error al guardar habilidad");
+    } catch (err: unknown) {
+      setError(err instanceof Error ? err.message : "Error al guardar habilidad");
     } finally {
       setLoading(false);
     }

@@ -26,9 +26,8 @@ export default function LoginPage() {
     try {
       await signIn(email, password);
       router.push('/admin/dashboard');
-    } catch (error: any) {
+    } catch {
       setError('Credenciales incorrectas. Por favor, intenta de nuevo.');
-      console.error('Login error:', error);
     } finally {
       setLoading(false);
     }
