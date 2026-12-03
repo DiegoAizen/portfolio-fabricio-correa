@@ -28,30 +28,25 @@ function DashboardContent() {
   const [deletingId, setDeletingId] = useState<string | null>(null);
 
   useEffect(() => {
-    fetchData();
+    let active = true;
+    const loadData = async () => {
+      try {
+        const [projectsRes, skillsRes] = await Promise.all([fetch('/api/projects'), fetch('/api/skills')]);
+        const projectsData = await projectsRes.json();
+        const skillsData = await skillsRes.json();
+        if (!active) return;
+        setProjects(Array.isArray(projectsData) ? projectsData : []);
+        setSkills(Array.isArray(skillsData) ? skillsData : []);
+      } catch (error) {
+        console.error('Error fetching data:', error);
+        if (active) { setProjects([]); setSkills([]); }
+      } finally {
+        if (active) setLoading(false);
+      }
+    };
+    void loadData();
+    return () => { active = false; };
   }, []);
-
-  const fetchData = async () => {
-    try {
-      const [projectsRes, skillsRes] = await Promise.all([
-        fetch('/api/projects'),
-        fetch('/api/skills')
-      ]);
-
-      const projectsData = await projectsRes.json();
-      const skillsData = await skillsRes.json();
-
-      // Asegurarse de que sean arrays
-      setProjects(Array.isArray(projectsData) ? projectsData : []);
-      setSkills(Array.isArray(skillsData) ? skillsData : []);
-    } catch (error) {
-      console.error('Error fetching data:', error);
-      setProjects([]);
-      setSkills([]);
-    } finally {
-      setLoading(false);
-    }
-  };
 
   const handleSignOut = async () => {
     try {
