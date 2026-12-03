@@ -8,15 +8,11 @@ import { profile } from "@/lib/portfolio";
 
 const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
 const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"] });
-
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://diegocorrea.dev";
+const configuredSiteUrl = process.env.NEXT_PUBLIC_SITE_URL;
 
 export const metadata: Metadata = {
-  metadataBase: new URL(siteUrl),
-  title: {
-    default: "Diego Correa — Software, SaaS & AI",
-    template: "%s | Diego Correa",
-  },
+  ...(configuredSiteUrl ? { metadataBase: new URL(configuredSiteUrl) } : {}),
+  title: { default: "Diego Correa — Software, SaaS & AI", template: "%s | Diego Correa" },
   description: "Portafolio de Diego Correa. Desarrollo de software, aplicaciones web y móviles, plataformas SaaS, inteligencia artificial y automatización.",
   applicationName: "Diego Correa Portfolio",
   keywords: ["Diego Correa", "desarrollo de software", "Next.js", "React Native", "SaaS", "inteligencia artificial", "automatización"],
