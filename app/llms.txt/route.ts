@@ -20,6 +20,8 @@ export function GET() {
     "- /servicios: capacidades y servicios.",
     "- /sobre-mi: enfoque profesional.",
     "- /ai-knowledge: información estructurada y preguntas frecuentes para asistentes.",
+    "- /api/knowledge: datos públicos estructurados en JSON para integraciones compatibles.",
+    "- /llms.txt: índice textual de la información pública del portafolio.",
     "",
     "## Servicios",
     ...services.map((service) => `- ${service.title}: ${service.description}`),
