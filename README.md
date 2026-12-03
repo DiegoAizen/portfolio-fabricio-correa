@@ -21,6 +21,10 @@ npm run dev
 - `npm run build`: build de producción.
 - `npm run check`: lint, typecheck y build en secuencia.
 
+## Variables de entorno
+
+Copia `.env.example` a `.env.local` para desarrollo. El sitio público usa `NEXT_PUBLIC_SITE_URL`; el panel Firebase permanece deshabilitado mientras `NEXT_PUBLIC_ADMIN_EMAIL` esté vacío. No añadas claves privadas de Firebase Admin: el SDK Admin ya no forma parte del proyecto.
+
 ## Estructura principal
 
 - `app/`: rutas y metadata.
