@@ -41,8 +41,19 @@ function ProjectCard({ project, index }: { project: (typeof projects)[number]; i
 
 export default function PortfolioHome() {
   const featuredProjects = projects.filter((project) => project.featured);
+  const faqStructuredData = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqs.map((faq) => ({
+      "@type": "Question",
+      name: faq.question,
+      acceptedAnswer: { "@type": "Answer", text: faq.answer },
+    })),
+  };
+
   return (
     <main>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqStructuredData).replace(/</g, "\\u003c") }} />
       <section className="hero-section" id="inicio">
         <div className="hero-grid" aria-hidden="true" />
         <div className="hero-glow hero-glow-a" aria-hidden="true" />
