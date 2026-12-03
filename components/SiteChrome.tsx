@@ -28,7 +28,7 @@ export default function SiteChrome({ children }: Readonly<{ children: React.Reac
         <div className="container footer-inner">
           <Link className="brand" href="/"><span className="brand-symbol">D<span>.</span></span><span>Diego Correa</span></Link>
           <p>Software, producto e inteligencia artificial.</p>
-          <div className="footer-links"><Link href="/ai-knowledge">Conocimiento IA</Link><Link href="/proyectos">Proyectos</Link><a href={profile.github} target="_blank" rel="noreferrer">GitHub ↗</a><a href={`https://wa.me/${profile.whatsapp}`} target="_blank" rel="noreferrer">WhatsApp ↗</a></div>
+          <div className="footer-links"><Link href="/proyectos">Proyectos</Link><a href={profile.github} target="_blank" rel="noreferrer">GitHub ↗</a><a href={`https://wa.me/${profile.whatsapp}`} target="_blank" rel="noreferrer">WhatsApp ↗</a></div>
           <small>© {new Date().getFullYear()} Diego Correa. Hecho con intención.</small>
         </div>
       </footer>
