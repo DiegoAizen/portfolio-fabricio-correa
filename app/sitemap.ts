@@ -5,7 +5,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://portfolio-fabricio-correa.vercel.app";
   if (!baseUrl) return [];
 
-  const routes = ["", "/proyectos", "/servicios", "/sobre-mi", "/ai-knowledge", "/llms.txt"];
+  const routes = ["", "/proyectos", "/servicios", "/sobre-mi", "/llms.txt"];
   const staticEntries = routes.map((route) => ({
     url: `${baseUrl}${route}`,
     lastModified: new Date(),
