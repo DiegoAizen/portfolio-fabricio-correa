@@ -234,6 +234,121 @@ export const projects: PortfolioProject[] = [
     featured: false,
     note: "Se presenta solo a nivel conceptual; no se publican endpoints privados, identificadores ni credenciales.",
   },
+
+  {
+    slug: "localia",
+    name: "Localia",
+    category: "Comercio local · SaaS",
+    tagline: "Operaciones digitales para comercios con varias sucursales.",
+    description: "Plataforma mobile-first en fase inicial para negocios locales, con aplicación de gestión, escaparates web y herramientas compartidas para inventario, pedidos y equipos.",
+    challenge: "Unificar la operación de cada comercio y sus sucursales sin perder la identidad de marca, el control de inventario ni la trazabilidad de pedidos.",
+    solution: "Fundación de un monorepo con aplicación móvil Expo, storefront web, paquetes compartidos y Supabase como base de datos.",
+    highlights: [
+      "Una página pública de marca por negocio.",
+      "Identificador QR independiente para cada sucursal.",
+      "Inventario, pedidos, información comercial y acceso de empleados por sucursal.",
+      "Arquitectura compartida para móvil, web y reglas de negocio."
+    ],
+    technologies: ["Expo", "React Native", "Next.js", "Supabase", "TypeScript", "pnpm"],
+    status: "Diseño / planificación",
+    featured: false,
+    note: "Fundación inicial del producto. Se presenta como proyecto independiente; no confundir con Bizzoo Comercio."
+  },
+  {
+    slug: "applypilot",
+    name: "ApplyPilot",
+    category: "Productividad · Búsqueda laboral",
+    tagline: "Un copiloto para organizar la búsqueda de empleo.",
+    description: "MVP personal que reúne ofertas, las ordena por compatibilidad y ayuda a preparar y seguir postulaciones en España y Latinoamérica.",
+    challenge: "Reducir el trabajo repetitivo de buscar ofertas, comparar requisitos y mantener el seguimiento de candidaturas en distintos portales y mercados.",
+    solution: "Aplicación Next.js con backend FastAPI y Supabase para autenticación, preferencias, búsqueda, límites de uso y seguimiento de postulaciones.",
+    highlights: [
+      "Búsqueda real de ofertas para España, Ecuador y otros mercados soportados.",
+      "Ranking explicado, deduplicación y filtros por perfil.",
+      "Preparación de cartas y seguimiento de postulaciones.",
+      "Datos aislados por usuario mediante Row Level Security."
+    ],
+    technologies: ["Next.js", "FastAPI", "Python", "Supabase", "PostgreSQL"],
+    status: "MVP / piloto",
+    featured: false,
+    note: "Herramienta personal funcional y MVP técnico; no está abierta comercialmente ni procesa pagos reales."
+  },
+  {
+    slug: "social-intelligence",
+    name: "Social Intelligence Platform",
+    category: "Analítica · Inteligencia artificial",
+    tagline: "Convierte conversación pública en señales útiles.",
+    description: "Plataforma SaaS en desarrollo para monitorizar tendencias, temas y actividad pública de marcas, creadores y entidades, con análisis agregado y reportes.",
+    challenge: "Unificar señales públicas de varias redes y convertir grandes volúmenes de conversación en tendencias, alertas y resúmenes comprensibles.",
+    solution: "Arquitectura multi-tenant con Next.js, PostgreSQL en Neon, Drizzle y una capa de proveedores intercambiables para normalizar fuentes externas.",
+    highlights: [
+      "Monitorización de palabras clave, temas y perfiles públicos.",
+      "Detección de tendencias, cambios y alertas.",
+      "Análisis agregado de sentimiento y agrupación temática.",
+      "Resúmenes e informes asistidos por IA."
+    ],
+    technologies: ["Next.js", "TypeScript", "Neon PostgreSQL", "Drizzle ORM", "Stripe", "IA"],
+    status: "En desarrollo",
+    featured: false,
+    note: "El alcance se limita a información pública y agregada. No contempla perfiles sensibles individuales ni microsegmentación política personal."
+  },
+  {
+    slug: "financia-pyme-ai",
+    name: "Financia Pyme AI",
+    category: "IA · Ayudas públicas",
+    tagline: "Oportunidades de financiación pública con evidencia.",
+    description: "Agente en diseño para ayudar a pymes y autónomos en España a localizar ayudas oficiales, evaluar requisitos y preparar expedientes documentales.",
+    challenge: "Las convocatorias y requisitos están dispersos entre fuentes oficiales y cada empresa necesita entender qué oportunidades encajan y qué documentación falta.",
+    solution: "Diseño de un flujo que combina vigilancia de fuentes oficiales, perfil empresarial persistente, reglas deterministas y asistencia IA con evidencia trazable.",
+    highlights: [
+      "Seguimiento de fuentes oficiales de ayudas y financiación.",
+      "Evaluación de requisitos con reglas y referencias verificables.",
+      "Priorización de oportunidades y checklist de documentos.",
+      "Preparación del expediente para revisión humana."
+    ],
+    technologies: ["Next.js", "PostgreSQL", "Neon", "TypeScript", "Zod", "IA"],
+    status: "Diseño / planificación",
+    featured: false,
+    note: "Proyecto en fase inicial. No garantiza elegibilidad ni sustituye la revisión profesional o la presentación oficial."
+  },
+  {
+    slug: "logexa",
+    name: "Logexa",
+    category: "Logística · SaaS",
+    tagline: "Gestión inteligente de almacenes y operaciones.",
+    description: "Ecosistema en desarrollo para la gestión de almacenes, con aplicación operativa móvil y una web comercial y de cuenta para planes, uso y facturación.",
+    challenge: "Coordinar productos, ubicaciones, movimientos y tareas de almacén, y conectar esa operación con cuentas, planes y límites de servicio.",
+    solution: "Diseño de una plataforma con experiencia operativa móvil y web Next.js conectada a PostgreSQL y servicios de suscripción.",
+    highlights: [
+      "Panel de administración, productos y movimientos recientes.",
+      "Mapa visual 2.5D y ubicación de mercancía por estantería.",
+      "Tareas de guardado y ubicación con trazabilidad.",
+      "Estimador de planes, cuenta, consumo y facturación como alcance web."
+    ],
+    technologies: ["Next.js", "PostgreSQL", "Neon", "Stripe", "QR", "React Native"],
+    status: "En desarrollo",
+    featured: false,
+    note: "Proyecto en desarrollo. Las funciones comerciales y de facturación deben distinguirse de los flujos operativos que estén realmente desplegados."
+  },
+  {
+    slug: "aizen-treasury",
+    name: "Aizen Treasury",
+    category: "Investigación · Sistemas financieros",
+    tagline: "Un laboratorio multi-mercado de tesorería simulada.",
+    description: "Experimento de investigación con agentes de análisis, decisiones de cartera y un motor determinista de paper trading para validar flujos de forma controlada.",
+    challenge: "Separar la investigación generada por agentes de las decisiones de cartera y del registro contable, manteniendo trazabilidad y límites de seguridad.",
+    solution: "Backend FastAPI con PostgreSQL en Neon, informes normalizados, un gestor de cartera y un motor de ejecución exclusivamente simulado.",
+    highlights: [
+      "Workers de investigación con un esquema común.",
+      "Decisiones de cartera separadas de los agentes de análisis.",
+      "Registro de operaciones, posiciones y NAV simulados.",
+      "Integraciones de testnet preparadas sin firma ni movimientos reales."
+    ],
+    technologies: ["Python", "FastAPI", "Neon PostgreSQL", "Paper Trading", "Alchemy"],
+    status: "Laboratorio interno",
+    featured: false,
+    note: "Paper-only: no utiliza fondos reales, no firma transacciones y no ejecuta órdenes reales. No es asesoramiento financiero."
+  },
 ];
 
 export const services = [
