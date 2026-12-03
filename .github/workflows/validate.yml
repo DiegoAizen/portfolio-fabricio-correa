@@ -50,8 +50,11 @@ jobs:
             fi
             sleep 1
           done
-          for route in / /proyectos /servicios /sobre-mi /ai-knowledge /llms.txt /api/knowledge /robots.txt /sitemap.xml; do
+          for route in / /proyectos /proyectos/ruti /proyectos/applypilot /proyectos/logexa /proyectos/aizen-treasury /servicios /sobre-mi /ai-knowledge /llms.txt /api/knowledge /robots.txt /sitemap.xml; do
             curl -fsS "http://127.0.0.1:3000$route" -o /dev/null
             echo "OK $route"
           done
           grep -q "Construyo tecnología" /tmp/portfolio-home.html
+          curl -fsS http://127.0.0.1:3000/api/knowledge -o /tmp/portfolio-knowledge.json
+          grep -q "ApplyPilot" /tmp/portfolio-knowledge.json
+          grep -q "Social Intelligence Platform" /tmp/portfolio-knowledge.json
