@@ -287,7 +287,7 @@ export const projects: PortfolioProject[] = [
       "Análisis agregado de sentimiento y agrupación temática.",
       "Resúmenes e informes asistidos por IA."
     ],
-    technologies: ["Next.js", "TypeScript", "Neon PostgreSQL", "Drizzle ORM", "Stripe", "IA"],
+    technologies: ["Next.js", "TypeScript", "Neon PostgreSQL", "Drizzle ORM", "NextAuth", "IA"],
     status: "En desarrollo",
     featured: false,
     note: "El alcance se limita a información pública y agregada. No contempla perfiles sensibles individuales ni microsegmentación política personal."
