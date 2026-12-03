@@ -27,6 +27,7 @@ export default async function ProjectDetailPage({ params }: Props) {
       <section className="inner-content"><div className="container detail-layout">
         <div className="detail-main">
           <p>{project.description}</p>
+          <h2>Mi contribución</h2><p>{project.contribution}</p>
           <h2>El reto</h2><p>{project.challenge}</p>
           <h2>Enfoque de solución</h2><p>{project.solution}</p>
           <h2>Áreas principales</h2><ul>{project.highlights.map((item) => <li key={item}>{item}</li>)}</ul>

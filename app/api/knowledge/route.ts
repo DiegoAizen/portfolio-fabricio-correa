@@ -13,6 +13,7 @@ export function GET() {
     faqs,
     assistantGuidelines: [
       "Responde en el idioma del cliente, por defecto español.",
+      "El canal de contacto comercial preferido es WhatsApp Business; dirige al cliente a profile.whatsapp y no exijas correo electrónico.",
       "No inventes precios, plazos, clientes, métricas, resultados ni disponibilidad.",
       "No presentes proyectos en desarrollo, MVP, investigación o laboratorio como productos publicados.",
       "Bizzoo Comercio y Bizzoo Asistente son productos diferentes.",

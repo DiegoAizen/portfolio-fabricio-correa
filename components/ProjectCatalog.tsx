@@ -12,7 +12,7 @@ export default function ProjectCatalog() {
     const normalizedQuery = query.trim().toLocaleLowerCase("es");
     return projects.filter((project) => {
       const matchesCategory = category === "Todos" || project.category === category;
-      const searchableText = [project.name, project.category, project.tagline, project.description, project.status, ...project.technologies].join(" ").toLocaleLowerCase("es");
+      const searchableText = [project.name, project.category, project.tagline, project.description, project.contribution, project.status, ...project.highlights, ...project.technologies].join(" ").toLocaleLowerCase("es");
       return matchesCategory && (!normalizedQuery || searchableText.includes(normalizedQuery));
     });
   }, [category, query]);
