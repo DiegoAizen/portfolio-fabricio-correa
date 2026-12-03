@@ -52,6 +52,10 @@ service cloud.firestore {
 
 La regla de mensajes se mantiene cerrada porque todavía no existe un formulario de contacto implementado con validación y protección antiabuso. Si se añade, diseñar una regla específica con validación de campos, tamaño, frecuencia y tratamiento de datos.
 
+## Acceso a la interfaz administrativa
+
+La interfaz también comprueba `NEXT_PUBLIC_ADMIN_EMAIL` y solo muestra el panel a la cuenta cuyo email coincida. Si la variable no está configurada, el panel queda bloqueado. Esta comprobación de cliente es una capa de UX, no sustituye las reglas de Firestore: el UID administrador debe quedar restringido en reglas activas.
+
 ## Checklist antes de publicar reglas
 
 1. Confirmar el proyecto Firebase correcto.
