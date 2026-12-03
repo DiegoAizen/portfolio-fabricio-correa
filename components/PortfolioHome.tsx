@@ -153,7 +153,7 @@ export default function PortfolioHome() {
           <h2>¿Tienes un problema<br />que merece una solución?</h2>
           <p>Cuéntame qué quieres construir o mejorar. El primer paso es entender el objetivo y definir un alcance realista.</p>
           <div className="contact-actions">
-            <a className="button button-primary" href={profile.github} target="_blank" rel="noreferrer">Conectar en GitHub <Arrow /></a>
+            <a className="button button-primary" href={`https://wa.me/${profile.whatsapp}`} target="_blank" rel="noreferrer">Hablar por WhatsApp <Arrow /></a>
             <Link className="button button-secondary" href="/ai-knowledge">Información profesional</Link>
           </div>
         </div>
