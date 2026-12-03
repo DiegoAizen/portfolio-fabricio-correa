@@ -2,7 +2,9 @@ import type { MetadataRoute } from "next";
 import { projects } from "@/lib/portfolio";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://diegocorrea.dev";
+  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL;
+  if (!baseUrl) return [];
+
   const routes = ["", "/proyectos", "/servicios", "/sobre-mi", "/ai-knowledge", "/llms.txt"];
   const staticEntries = routes.map((route) => ({
     url: `${baseUrl}${route}`,
