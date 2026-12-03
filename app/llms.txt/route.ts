@@ -13,6 +13,7 @@ export function GET() {
     `- Perfil: ${profile.role}`,
     `- Ubicación pública: ${profile.location}`,
     `- GitHub: ${profile.github}`,
+    `- Contacto comercial preferido: WhatsApp Business (+${profile.whatsapp})`,
     "",
     "## Páginas principales",
     "- /: presentación y selección de proyectos.",
