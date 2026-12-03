@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { projects } from "@/lib/portfolio";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL;
+  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://portfolio-fabricio-correa.vercel.app";
   if (!baseUrl) return [];
 
   const routes = ["", "/proyectos", "/servicios", "/sobre-mi", "/ai-knowledge", "/llms.txt"];
