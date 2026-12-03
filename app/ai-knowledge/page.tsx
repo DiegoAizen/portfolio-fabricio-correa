@@ -5,7 +5,7 @@ import { faqs, profile, projects, services } from "@/lib/portfolio";
 export const metadata: Metadata = {
   title: "Información profesional para asistentes IA",
   description: "Fuente pública y estructurada sobre Diego Correa, sus capacidades, proyectos, servicios y preguntas frecuentes.",
-  robots: { index: true, follow: true },
+  robots: { index: false, follow: false },
 };
 
 export default function AIKnowledgePage() {
