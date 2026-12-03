@@ -17,9 +17,7 @@ npm run dev
 
 - `npm run dev`: servidor local.
 - `npm run lint`: ESLint.
-- `npm run typecheck`: comprobación TypeScript.
 - `npm run build`: build de producción.
-- `npm run check`: lint, typecheck y build en secuencia.
 
 ## Estructura principal
 
