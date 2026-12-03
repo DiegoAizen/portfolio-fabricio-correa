@@ -35,6 +35,7 @@ export const profile = {
     "Diseño y construyo aplicaciones, plataformas SaaS y herramientas inteligentes. Me interesa conectar tecnología, producto y automatización para resolver problemas reales.",
   location: "España",
   github: "https://github.com/DiegoAizen",
+  whatsapp: "34613440223",
 };
 
 export const projects: PortfolioProject[] = [
