@@ -413,4 +413,29 @@ export const faqs = [
     answer:
       "No. Cada proyecto muestra su estado para distinguir desarrollos activos, MVP, investigación y laboratorios internos. La presencia en el portafolio no significa que esté disponible comercialmente.",
   },
+  {
+    question: "¿Qué es ApplyPilot?",
+    answer:
+      "Es un MVP personal de búsqueda laboral que reúne ofertas, las ordena por compatibilidad y ayuda a preparar y seguir postulaciones. No está abierto comercialmente.",
+  },
+  {
+    question: "¿Qué es Social Intelligence Platform?",
+    answer:
+      "Es una plataforma SaaS en desarrollo para analizar tendencias y conversación pública agregada sobre marcas, temas y perfiles públicos. No está diseñada para crear perfiles sensibles individuales.",
+  },
+  {
+    question: "¿Qué es Financia Pyme AI?",
+    answer:
+      "Es un proyecto en diseño para localizar ayudas públicas para pymes y autónomos, revisar requisitos con evidencia y preparar documentación para revisión humana. No garantiza elegibilidad.",
+  },
+  {
+    question: "¿Localia y Bizzoo Comercio son el mismo producto?",
+    answer:
+      "No. Bizzoo Comercio es un marketplace para comercios, clientes y repartidores. Localia es un proyecto independiente en fase inicial centrado en la operación de negocios y sucursales.",
+  },
+  {
+    question: "¿Aizen Treasury opera con dinero real?",
+    answer:
+      "No. Es un laboratorio interno de paper trading: no utiliza fondos reales, no firma transacciones y no ejecuta órdenes reales.",
+  },
 ];
