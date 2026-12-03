@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { AuthProvider } from "@/lib/auth/AuthContext";
+import { redirect } from "next/navigation";
 
 export const metadata: Metadata = {
   title: "Administración",
@@ -7,5 +8,6 @@ export const metadata: Metadata = {
 };
 
 export default function AdminLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+  if (!process.env.NEXT_PUBLIC_ADMIN_EMAIL) redirect("/");
   return <AuthProvider>{children}</AuthProvider>;
 }

@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { getAllSkills, getSkillsByCategory } from "@/lib/firebase/firestore";
 
 export async function GET(request: NextRequest) {
+  if (!process.env.NEXT_PUBLIC_ADMIN_EMAIL) return NextResponse.json({ error: "Not found" }, { status: 404 });
   try {
     const category = request.nextUrl.searchParams.get("category");
     const skills = category ? await getSkillsByCategory(category) : await getAllSkills();

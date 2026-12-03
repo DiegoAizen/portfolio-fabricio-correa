@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { getAllProjects, getFeaturedProjects } from "@/lib/firebase/firestore";
 
 export async function GET(request: NextRequest) {
+  if (!process.env.NEXT_PUBLIC_ADMIN_EMAIL) return NextResponse.json({ error: "Not found" }, { status: 404 });
   try {
     const featured = request.nextUrl.searchParams.get("featured");
     const projects = featured === "true" ? await getFeaturedProjects() : await getAllProjects();
