@@ -17,6 +17,7 @@ export type PortfolioProject = {
   category: string;
   tagline: string;
   description: string;
+  contribution: string;
   challenge: string;
   solution: string;
   highlights: string[];
@@ -41,6 +42,7 @@ export const projects: PortfolioProject[] = [
     slug: "ruti",
     name: "Ruti",
     category: "Movilidad · Aplicaciones",
+    contribution: "Diseño de producto, arquitectura técnica y desarrollo de las aplicaciones y servicios backend.",
     tagline: "Movilidad compartida para conectar ciudades.",
     description:
       "Plataforma en desarrollo para movilidad compartida interurbana, con aplicaciones para pasajeros y profesionales y herramientas de coordinación para asociaciones.",
@@ -63,6 +65,7 @@ export const projects: PortfolioProject[] = [
     slug: "bizzoo-comercio",
     name: "Bizzoo Comercio",
     category: "Marketplace · Comercio",
+    contribution: "Diseño del producto y desarrollo de la experiencia móvil, web y flujos de comercio y reparto.",
     tagline: "Herramientas digitales para el comercio local.",
     description:
       "Marketplace en desarrollo que conecta comercios locales, clientes y repartidores mediante una experiencia de compra y gestión integrada.",
@@ -86,6 +89,7 @@ export const projects: PortfolioProject[] = [
     slug: "bizzoo-asistente",
     name: "Bizzoo Asistente",
     category: "IA · Atención al cliente",
+    contribution: "Definición del producto, prototipado del asistente y diseño de flujos conversacionales y operativos.",
     tagline: "Atención conversacional para negocios.",
     description:
       "Asistente empresarial configurable para WhatsApp y web, con un panel operativo para gestionar conversaciones, pedidos, citas, reservas y catálogo.",
@@ -108,6 +112,7 @@ export const projects: PortfolioProject[] = [
     slug: "gym-mpv",
     name: "Gym MPV",
     category: "SaaS · Fitness",
+    contribution: "Arquitectura de producto y desarrollo de la plataforma web y móvil con backend compartido.",
     tagline: "Un ecosistema digital para gimnasios y entrenadores.",
     description:
       "Plataforma SaaS en desarrollo para gimnasios, entrenadores y usuarios, con web para negocios y aplicación móvil Expo conectadas a un backend compartido.",
@@ -129,6 +134,7 @@ export const projects: PortfolioProject[] = [
     slug: "domotica-ia",
     name: "Domótica + IA",
     category: "IoT · Automatización",
+    contribution: "Investigación técnica y diseño de la arquitectura local/cloud y de automatización.",
     tagline: "Automatización inteligente con control local.",
     description:
       "Proyecto en fase inicial de diseño para una solución de hogar inteligente con dispositivos conectados, automatizaciones locales y servicios cloud.",
@@ -151,6 +157,7 @@ export const projects: PortfolioProject[] = [
     slug: "aizens-trading-floor",
     name: "Aizens Trading Floor",
     category: "I+D · Sistemas multiagente",
+    contribution: "Diseño de la arquitectura multiagente, reglas de riesgo y herramientas de análisis y backtesting.",
     tagline: "Un laboratorio multiagente para análisis y backtesting.",
     description:
       "Entorno experimental para organizar agentes especializados por mercado y evaluar estrategias mediante datos, simulación y backtesting.",
@@ -173,6 +180,7 @@ export const projects: PortfolioProject[] = [
     slug: "aizens-agency",
     name: "Aizens Agency",
     category: "SaaS · Prospección comercial",
+    contribution: "Definición del producto, flujos de prospección y arquitectura de la plataforma.",
     tagline: "Inteligencia para descubrir oportunidades de negocio.",
     description:
       "Concepto de plataforma para investigar mercados locales, detectar carencias digitales y organizar oportunidades comerciales.",
@@ -194,6 +202,7 @@ export const projects: PortfolioProject[] = [
     slug: "postalsorter",
     name: "PostalSorter",
     category: "OCR · Logística",
+    contribution: "Diseño y desarrollo del MVP de OCR, clasificación postal y preparación de rutas.",
     tagline: "Clasificación postal asistida y planificación de rutas.",
     description:
       "Aplicación móvil MVP para empresas de mensajería que ayuda a clasificar correspondencia, validar direcciones y organizar rutas de reparto.",
@@ -216,6 +225,7 @@ export const projects: PortfolioProject[] = [
     slug: "aizen-brain",
     name: "Aizen Brain",
     category: "IA · Infraestructura de conocimiento",
+    contribution: "Integración de NotebookLM y MCP para consulta de conocimiento y continuidad entre agentes.",
     tagline: "Conocimiento conectado para flujos de trabajo con IA.",
     description:
       "Infraestructura interna de experimentación para conectar documentación, cuadernos de conocimiento y agentes mediante herramientas interoperables.",
@@ -239,6 +249,7 @@ export const projects: PortfolioProject[] = [
     slug: "localia",
     name: "Localia",
     category: "Comercio local · SaaS",
+    contribution: "Definición inicial del producto y desarrollo de la base técnica compartida para web y móvil.",
     tagline: "Operaciones digitales para comercios con varias sucursales.",
     description: "Plataforma mobile-first en fase inicial para negocios locales, con aplicación de gestión, escaparates web y herramientas compartidas para inventario, pedidos y equipos.",
     challenge: "Unificar la operación de cada comercio y sus sucursales sin perder la identidad de marca, el control de inventario ni la trazabilidad de pedidos.",
@@ -258,6 +269,7 @@ export const projects: PortfolioProject[] = [
     slug: "applypilot",
     name: "ApplyPilot",
     category: "Productividad · Búsqueda laboral",
+    contribution: "Diseño y desarrollo end-to-end del MVP personal de búsqueda y seguimiento de empleo.",
     tagline: "Un copiloto para organizar la búsqueda de empleo.",
     description: "MVP personal que reúne ofertas, las ordena por compatibilidad y ayuda a preparar y seguir postulaciones en España y Latinoamérica.",
     challenge: "Reducir el trabajo repetitivo de buscar ofertas, comparar requisitos y mantener el seguimiento de candidaturas en distintos portales y mercados.",
@@ -277,6 +289,7 @@ export const projects: PortfolioProject[] = [
     slug: "social-intelligence",
     name: "Social Intelligence Platform",
     category: "Analítica · Inteligencia artificial",
+    contribution: "Definición del producto y desarrollo del MVP de analítica social agregada.",
     tagline: "Convierte conversación pública en señales útiles.",
     description: "Plataforma SaaS en desarrollo para monitorizar tendencias, temas y actividad pública de marcas, creadores y entidades, con análisis agregado y reportes.",
     challenge: "Unificar señales públicas de varias redes y convertir grandes volúmenes de conversación en tendencias, alertas y resúmenes comprensibles.",
@@ -296,6 +309,7 @@ export const projects: PortfolioProject[] = [
     slug: "financia-pyme-ai",
     name: "Financia Pyme AI",
     category: "IA · Ayudas públicas",
+    contribution: "Definición del producto y arquitectura inicial del agente de ayudas públicas.",
     tagline: "Oportunidades de financiación pública con evidencia.",
     description: "Agente en diseño para ayudar a pymes y autónomos en España a localizar ayudas oficiales, evaluar requisitos y preparar expedientes documentales.",
     challenge: "Las convocatorias y requisitos están dispersos entre fuentes oficiales y cada empresa necesita entender qué oportunidades encajan y qué documentación falta.",
@@ -315,6 +329,7 @@ export const projects: PortfolioProject[] = [
     slug: "logexa",
     name: "Logexa",
     category: "Logística · SaaS",
+    contribution: "Diseño de la experiencia web y desarrollo de la base del portal comercial y de cuenta.",
     tagline: "Gestión inteligente de almacenes y operaciones.",
     description: "Ecosistema en desarrollo para la gestión de almacenes, con aplicación operativa móvil y una web comercial y de cuenta para planes, uso y facturación.",
     challenge: "Coordinar productos, ubicaciones, movimientos y tareas de almacén, y conectar esa operación con cuentas, planes y límites de servicio.",
@@ -334,6 +349,7 @@ export const projects: PortfolioProject[] = [
     slug: "aizen-treasury",
     name: "Aizen Treasury",
     category: "Investigación · Sistemas financieros",
+    contribution: "Diseño de la arquitectura de investigación y desarrollo del motor de simulación paper-only.",
     tagline: "Un laboratorio multi-mercado de tesorería simulada.",
     description: "Experimento de investigación con agentes de análisis, decisiones de cartera y un motor determinista de paper trading para validar flujos de forma controlada.",
     challenge: "Separar la investigación generada por agentes de las decisiones de cartera y del registro contable, manteniendo trazabilidad y límites de seguridad.",
