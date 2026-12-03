@@ -1,4 +1,4 @@
-export type ProjectStatus = "En desarrollo" | "MVP / piloto" | "Investigación" | "Laboratorio interno";
+export type ProjectStatus = "En desarrollo" | "MVP / piloto" | "Demo / prototipo" | "Diseño / planificación" | "Investigación" | "Laboratorio interno";
 
 export type PortfolioProject = {
   slug: string;
@@ -32,18 +32,18 @@ export const projects: PortfolioProject[] = [
     category: "Movilidad · Aplicaciones",
     tagline: "Movilidad compartida para conectar ciudades.",
     description:
-      "Ecosistema digital de transporte compartido interurbano, con experiencias diferenciadas para pasajeros y profesionales y herramientas de coordinación para asociaciones.",
+      "Plataforma en desarrollo para movilidad compartida interurbana, con aplicaciones para pasajeros y profesionales y herramientas de coordinación para asociaciones.",
     challenge:
       "Organizar la demanda de viajes, los turnos y la disponibilidad de vehículos en rutas interurbanas donde la coordinación todavía depende de procesos manuales.",
     solution:
-      "Diseño de una plataforma con aplicaciones móviles, gestión operativa y servicios backend para conectar reservas, profesionales, vehículos y coordinación.",
+      "Diseño de una arquitectura con aplicaciones móviles y una API única que concentra las reglas de reservas, plazas, asociaciones, vehículos y despacho.",
     highlights: [
-      "Experiencias móviles para pasajeros y profesionales.",
-      "Gestión de turnos, vehículos y colas por asociación.",
-      "Flujos de reserva, embarque mediante QR y seguimiento del viaje.",
-      "Arquitectura backend compartida para los distintos clientes.",
+      "Aplicaciones diferenciadas para pasajeros y para operaciones de conductor/coordinador.",
+      "Modelo multi-asociación con paradas, rutas, turnos, vehículos y colas.",
+      "Reservas de grupos de hasta cuatro plazas con inventario de asientos centralizado en backend.",
+      "Flujos previstos de embarque mediante código/QR y seguimiento del estado del viaje.",
     ],
-    technologies: ["React Native", "Expo", "Next.js", "Node.js", "Neon", "Vercel"],
+    technologies: ["React Native", "Expo", "Next.js", "API Node.js", "Neon PostgreSQL", "Render"],
     status: "En desarrollo",
     featured: true,
   },
@@ -53,18 +53,19 @@ export const projects: PortfolioProject[] = [
     category: "Marketplace · Comercio",
     tagline: "Herramientas digitales para el comercio local.",
     description:
-      "Plataforma marketplace que conecta comercios, clientes y repartidores mediante una experiencia de compra y gestión integrada.",
+      "Marketplace en desarrollo que conecta comercios locales, clientes y repartidores mediante una experiencia de compra y gestión integrada.",
     challenge:
       "Facilitar que negocios locales puedan mostrar sus productos, recibir pedidos y coordinar recogidas o entregas desde un mismo ecosistema.",
     solution:
-      "Diseño de una solución con aplicación para clientes, entorno de gestión para comercios y experiencia operativa para repartidores.",
+      "Construcción de una aplicación Expo con roles de cliente, comercio y delivery, una web de gestión y una base compartida en Supabase.",
     highlights: [
       "Catálogo y descubrimiento de comercios y productos.",
       "Pedidos con opciones de recogida y entrega.",
       "Gestión de pedidos para comercios.",
-      "Flujos de reparto y pagos según el mercado.",
+      "Operación de reparto con asignación, seguimiento y evidencia de entrega.",
+      "El MVP mantiene efectivo; los pagos en línea siguen pendientes de proveedor y validación.",
     ],
-    technologies: ["Next.js", "React Native", "Expo", "Stripe", "Bases de datos"],
+    technologies: ["Expo", "React Native", "Next.js", "Supabase", "PostgreSQL"],
     status: "En desarrollo",
     featured: true,
     note: "Las integraciones y medios de pago pueden variar según el país.",
@@ -75,21 +76,21 @@ export const projects: PortfolioProject[] = [
     category: "IA · Atención al cliente",
     tagline: "Atención conversacional para restaurantes.",
     description:
-      "Línea de producto independiente orientada a restaurantes que quieren automatizar conversaciones y tareas de atención mediante WhatsApp e inteligencia artificial.",
+      "Asistente empresarial configurable para WhatsApp y web, con un panel operativo para gestionar conversaciones, pedidos, citas, reservas y catálogo.",
     challenge:
       "Reducir tareas repetitivas de atención y ayudar a los negocios a responder de forma consistente a las consultas de sus clientes.",
     solution:
       "Concepto de asistente conversacional conectado a información y procesos del restaurante, con automatizaciones que deben configurarse según cada negocio.",
     highlights: [
-      "Atención conversacional como canal de entrada.",
-      "Respuestas basadas en información del negocio.",
-      "Automatización de consultas y flujos frecuentes.",
-      "Separación clara entre información pública y acciones que requieren confirmación.",
+      "Panel de recepción para atender conversaciones y excepciones.",
+      "Módulos de pedidos/cocina, agenda, reservas y catálogo.",
+      "Simulador de conversación para probar el flujo antes de activar canales externos.",
+      "Restricciones de servidor para cuotas, permisos y conexiones reales durante el demo.",
     ],
-    technologies: ["WhatsApp", "IA", "APIs", "Automatización"],
-    status: "En desarrollo",
+    technologies: ["Next.js", "Supabase", "WhatsApp", "IA conversacional", "APIs"],
+    status: "Demo / prototipo",
     featured: true,
-    note: "No confundir con Bizzoo Comercio: son productos distintos.",
+    note: "No confundir con Bizzoo Comercio: son productos distintos. El demo no habilita WhatsApp real persistente ni envíos externos sin autorización y controles del servidor.",
   },
   {
     slug: "gym-mpv",
@@ -97,16 +98,16 @@ export const projects: PortfolioProject[] = [
     category: "SaaS · Fitness",
     tagline: "Un ecosistema digital para gimnasios y entrenadores.",
     description:
-      "Plataforma web y móvil que reúne la gestión de centros deportivos, entrenadores y usuarios en un backend compartido.",
+      "Plataforma SaaS en desarrollo para gimnasios, entrenadores y usuarios, con web para negocios y aplicación móvil Expo conectadas a un backend compartido.",
     challenge:
       "Coordinar reservas, profesionales, clientes y servicios de entrenamiento sin fragmentar la experiencia entre herramientas inconexas.",
     solution:
-      "Arquitectura SaaS con una plataforma para negocios y una aplicación móvil con experiencias adaptadas a usuarios y entrenadores.",
+      "Diseño de una primera demo donde un negocio invita a un socio y a un entrenador, y las relaciones y permisos se resuelven desde el backend.",
     highlights: [
-      "Gestión de centros, personal y entrenadores.",
-      "Reservas y relación entre gimnasios y clientes.",
-      "Experiencias diferenciadas por rol.",
-      "Funciones de rutinas, nutrición y planificación asistida.",
+      "Web para negocios y entrenadores; aplicación móvil para socios y entrenadores.",
+      "Invitaciones por correo y asociación de usuarios con el centro o entrenador.",
+      "Reservas, clases y gestión de clientes como alcance del producto.",
+      "Rutinas, progreso y planificación como módulos previstos del ecosistema.",
     ],
     technologies: ["Next.js", "React", "React Native", "Expo", "Neon"],
     status: "En desarrollo",
@@ -118,7 +119,7 @@ export const projects: PortfolioProject[] = [
     category: "IoT · Automatización",
     tagline: "Automatización inteligente con control local.",
     description:
-      "Diseño de una solución de hogar inteligente que combina dispositivos conectados, automatizaciones locales y servicios cloud.",
+      "Proyecto en fase inicial de diseño para una solución de hogar inteligente con dispositivos conectados, automatizaciones locales y servicios cloud.",
     challenge:
       "Conectar dispositivos y sensores de diferentes tipos manteniendo una ejecución local fiable y una experiencia sencilla para el usuario.",
     solution:
@@ -130,9 +131,9 @@ export const projects: PortfolioProject[] = [
       "Diseño preparado para ampliar con funciones inteligentes.",
     ],
     technologies: ["Home Assistant", "Node-RED", "MQTT", "Zigbee", "Matter", "ESPHome"],
-    status: "Investigación",
+    status: "Diseño / planificación",
     featured: false,
-    note: "Proyecto en fase de diseño y validación; no representa instalaciones comerciales desplegadas.",
+    note: "El repositorio declara un arranque de desarrollo simulado: no hay instalaciones, cobros, pilotos ni despliegues productivos.",
   },
   {
     slug: "aizens-trading-floor",
@@ -174,7 +175,7 @@ export const projects: PortfolioProject[] = [
       "Organización de contactos y seguimiento comercial.",
     ],
     technologies: ["Next.js", "Neon", "IA", "Agentes", "Automatización"],
-    status: "En desarrollo",
+    status: "Diseño / planificación",
   },
   {
     slug: "postalsorter",
@@ -182,20 +183,20 @@ export const projects: PortfolioProject[] = [
     category: "OCR · Logística",
     tagline: "Clasificación postal asistida y planificación de rutas.",
     description:
-      "Herramienta para capturar información postal, reconocer direcciones y apoyar la clasificación por sectores y la preparación de rutas.",
+      "Aplicación móvil MVP para empresas de mensajería que ayuda a clasificar correspondencia, validar direcciones y organizar rutas de reparto.",
     challenge:
       "Reducir la clasificación manual de correspondencia y facilitar la identificación de calles, portales y zonas de reparto.",
     solution:
-      "Flujo de captura con OCR, validación de direcciones y una capa de organización geográfica para apoyar la preparación de recorridos.",
+      "Aplicación Expo con OCR local, validación geográfica y clasificación de correspondencia. La fotografía de la carta se procesa en el dispositivo y no se sube al servidor.",
     highlights: [
-      "Extracción de datos de dirección mediante OCR.",
-      "Validación de calle, portal y código postal.",
-      "Clasificación por sectores y reglas de reparto.",
-      "Preparación y optimización de rutas.",
+      "OCR local para capturar información de la carta.",
+      "Validación de direcciones de Barcelona mediante GeoBCN y revisión humana.",
+      "Clasificación por calle, tramo y código postal.",
+      "Asignación de rutas y navegación mediante Google Maps.",
     ],
-    technologies: ["OCR", "Python", "Mapas", "Neon", "PostgreSQL"],
+    technologies: ["Expo", "React Native", "ML Kit OCR", "GeoBCN", "Neon PostgreSQL", "Google Maps"],
     status: "MVP / piloto",
-    note: "La presentación pública excluye datos postales, direcciones y detalles operativos de terceros.",
+    note: "MVP para demostración y piloto controlado. La presentación pública excluye datos postales, direcciones y detalles operativos de terceros."
   },
   {
     slug: "aizen-brain",
