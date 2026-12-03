@@ -46,6 +46,7 @@ export const projects: PortfolioProject[] = [
     technologies: ["React Native", "Expo", "Next.js", "API Node.js", "Neon PostgreSQL", "Render"],
     status: "En desarrollo",
     featured: true,
+    note: "Antes de un piloto público deben verificarse la modalidad de transporte, títulos habilitantes, rutas, paradas, seguros y requisitos aplicables en Ecuador.",
   },
   {
     slug: "bizzoo-comercio",
@@ -74,13 +75,13 @@ export const projects: PortfolioProject[] = [
     slug: "bizzoo-asistente",
     name: "Bizzoo Asistente",
     category: "IA · Atención al cliente",
-    tagline: "Atención conversacional para restaurantes.",
+    tagline: "Atención conversacional para negocios.",
     description:
       "Asistente empresarial configurable para WhatsApp y web, con un panel operativo para gestionar conversaciones, pedidos, citas, reservas y catálogo.",
     challenge:
       "Reducir tareas repetitivas de atención y ayudar a los negocios a responder de forma consistente a las consultas de sus clientes.",
     solution:
-      "Concepto de asistente conversacional conectado a información y procesos del restaurante, con automatizaciones que deben configurarse según cada negocio.",
+      "Prototipo web con simulador de conversación y módulos de recepción, pedidos/cocina, agenda, reservas y catálogo. La conexión de canales externos está sujeta a restricciones y validaciones de backend.",
     highlights: [
       "Panel de recepción para atender conversaciones y excepciones.",
       "Módulos de pedidos/cocina, agenda, reservas y catálogo.",
@@ -123,12 +124,12 @@ export const projects: PortfolioProject[] = [
     challenge:
       "Conectar dispositivos y sensores de diferentes tipos manteniendo una ejecución local fiable y una experiencia sencilla para el usuario.",
     solution:
-      "Arquitectura basada en Home Assistant, Node-RED y protocolos abiertos, con una capa de gestión y experiencias móviles.",
+      "Diseño de arquitectura basado en Home Assistant, Node-RED y protocolos abiertos, con una futura capa de gestión y experiencias móviles.",
     highlights: [
-      "Integración de sensores y actuadores.",
-      "Automatizaciones locales y escenarios.",
-      "Conectividad mediante MQTT, Zigbee y Matter.",
-      "Diseño preparado para ampliar con funciones inteligentes.",
+      "Diseño de integración de sensores y actuadores.",
+      "Automatizaciones locales y escenarios como alcance previsto.",
+      "Evaluación de conectividad mediante MQTT, Zigbee y Matter.",
+      "Arquitectura preparada para ampliar con funciones inteligentes.",
     ],
     technologies: ["Home Assistant", "Node-RED", "MQTT", "Zigbee", "Matter", "ESPHome"],
     status: "Diseño / planificación",
@@ -145,7 +146,7 @@ export const projects: PortfolioProject[] = [
     challenge:
       "Centralizar señales, pruebas y métricas de distintos enfoques de análisis sin perder trazabilidad ni control del riesgo.",
     solution:
-      "Diseño de una arquitectura multiagente con áreas especializadas, panel de monitorización y separación explícita entre simulación y ejecución real.",
+      "Diseño de una arquitectura multiagente con áreas especializadas, panel de monitorización, entorno demo y controles de riesgo.",
     highlights: [
       "Agentes especializados por clase de activo.",
       "Backtesting y registro de resultados.",
@@ -276,7 +277,7 @@ export const faqs = [
   {
     question: "¿Bizzoo Comercio y Bizzoo Asistente son lo mismo?",
     answer:
-      "No. Bizzoo Comercio es un marketplace para comercios, clientes y repartidores. Bizzoo Asistente es una línea independiente de atención y automatización conversacional para restaurantes.",
+      "No. Bizzoo Comercio es un marketplace para comercios, clientes y repartidores. Bizzoo Asistente es un producto independiente de atención y automatización conversacional para negocios, con casos de uso como restaurantes, belleza y reparación de móviles.",
   },
   {
     question: "¿Todos los proyectos del portafolio están publicados?",
