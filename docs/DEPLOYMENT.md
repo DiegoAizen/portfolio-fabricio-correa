@@ -22,7 +22,9 @@ Do not promote to `main` unless the latest commit has a successful workflow.
 - Automatic Preview deployments are disabled to avoid repeated Vercel builds from every development push.
 - Do not re-enable previews unless Diego explicitly asks or a single approved visual review requires it.
 - A push to `main` triggers a production deployment. Promote only complete, validated blocks.
-- Default Vercel domain: `https://portfolio-fabricio-correa.vercel.app`.
+- Public portfolio domain selected for now: `https://portfolio-fabricio-correa.vercel.app` (Diego will add a custom domain later).
+- Primary contact channel: WhatsApp Business at `+34 613 44 02 23` (`https://wa.me/34613440223`).
+- Do not require visitors to provide an email address to contact Diego; primary CTAs must open the WhatsApp conversation.
 - `NEXT_PUBLIC_SITE_URL` overrides the default canonical/sitemap URL.
 
 ## Public access and SSO
